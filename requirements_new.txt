@@ -1,0 +1,12 @@
+torch
+transformers
+numpy
+pandas
+pyarrow
+tqdm
+scikit-learn
+sentencepiece
+beautifulsoup4
+datasets
+protobuf
+tiktoken
